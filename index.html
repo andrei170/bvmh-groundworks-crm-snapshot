@@ -54,6 +54,19 @@
   .avatar{width:30px;height:30px;border-radius:99px;background:var(--brand);color:#fff;display:flex;align-items:center;
     justify-content:center;font-size:12px;font-weight:700}
 
+  .dashstrip{background:#fff;border-bottom:1px solid var(--line);padding:16px 24px}
+  .dashhead{display:flex;align-items:center;gap:8px;font-size:12.5px;font-weight:700;color:var(--mut);margin-bottom:12px;
+    text-transform:uppercase;letter-spacing:.03em}
+  .dashhead iconify-icon{color:var(--brand);font-size:16px}
+  .dashgrid{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}
+  @media(max-width:1100px){.dashgrid{grid-template-columns:repeat(2,1fr)}}
+  .dashcard{background:#f9fafb;border:1px solid var(--line);border-radius:10px;padding:14px}
+  .dnum{font-size:22px;font-weight:800;color:var(--ink)}
+  .dlab{font-size:11.5px;color:var(--mut);margin:2px 0 8px}
+  .dtrend{display:flex;align-items:center;gap:4px;font-size:11px;color:var(--mut2);font-weight:600}
+  .dtrend.up{color:var(--green)}
+  .dtrend iconify-icon{font-size:13px}
+
   .stagebar{display:flex;gap:0;background:#fff;border-bottom:1px solid var(--line);padding:0 24px;overflow-x:auto}
   .stagetab{padding:12px 18px;font-size:13px;font-weight:600;color:var(--mut);border-bottom:2px solid transparent;white-space:nowrap}
   .stagetab.active{color:var(--brand);border-bottom-color:var(--brand)}
@@ -140,6 +153,17 @@
       </div>
     </div>
 
+    <div class="dashstrip">
+      <div class="dashhead"><iconify-icon icon="mdi:view-dashboard-outline"></iconify-icon>What you'd actually see on the Dashboard tab, at a glance, every morning</div>
+      <div class="dashgrid">
+        <div class="dashcard"><div class="dnum">14</div><div class="dlab">New leads this week</div><div class="dtrend up"><iconify-icon icon="mdi:trending-up"></iconify-icon>+6 vs last week</div></div>
+        <div class="dashcard"><div class="dnum">58 sec</div><div class="dlab">Avg. first response time</div><div class="dtrend up"><iconify-icon icon="mdi:trending-down"></iconify-icon>down from 4+ hrs</div></div>
+        <div class="dashcard"><div class="dnum">&pound;80,150</div><div class="dlab">Total pipeline value</div><div class="dtrend"><iconify-icon icon="mdi:sitemap-outline"></iconify-icon>across 14 open opportunities</div></div>
+        <div class="dashcard"><div class="dnum">0</div><div class="dlab">Leads untouched overnight</div><div class="dtrend up"><iconify-icon icon="mdi:shield-check-outline"></iconify-icon>auto-reply covers it</div></div>
+        <div class="dashcard"><div class="dnum">&pound;11,000</div><div class="dlab">Won this month</div><div class="dtrend"><iconify-icon icon="mdi:trophy-outline"></iconify-icon>3 jobs, more in pipeline</div></div>
+      </div>
+    </div>
+
     <div class="stagebar">
       <div class="stagetab active">Board view</div>
       <div class="stagetab">List view</div>
@@ -166,6 +190,20 @@
               <div class="row"><span class="value">&pound;6,800 est.</span><div class="avatars"><div class="miniavatar">BV</div></div></div>
               <div class="lastcontact"><iconify-icon icon="mdi:clock-outline"></iconify-icon>Received 22 min ago</div>
             </div>
+            <div class="oppcard">
+              <div class="name">Retaining wall enquiry</div>
+              <div class="biz">Littlehampton &middot; Facebook</div>
+              <div class="taglist"><span class="tag new">New</span></div>
+              <div class="row"><span class="value">&pound;3,400 est.</span><div class="avatars"><div class="miniavatar">JC</div></div></div>
+              <div class="lastcontact"><iconify-icon icon="mdi:clock-outline"></iconify-icon>Received 1 hr ago</div>
+            </div>
+            <div class="oppcard">
+              <div class="name">Driveway groundworks</div>
+              <div class="biz">Arundel &middot; website form</div>
+              <div class="taglist"><span class="tag new">New</span><span class="tag hot">Hot</span></div>
+              <div class="row"><span class="value">&pound;2,800 est.</span><div class="avatars"><div class="miniavatar">BV</div></div></div>
+              <div class="lastcontact"><iconify-icon icon="mdi:clock-outline"></iconify-icon>Received 2 hrs ago</div>
+            </div>
           </div>
 
           <div class="col">
@@ -183,6 +221,13 @@
               <div class="taglist"><span class="tag followup">Auto-replied</span></div>
               <div class="row"><span class="value">&pound;3,100 est.</span><div class="avatars"><div class="miniavatar">BV</div></div></div>
               <div class="lastcontact"><iconify-icon icon="mdi:message-reply-text-outline"></iconify-icon>Replied in 3 min</div>
+            </div>
+            <div class="oppcard amber">
+              <div class="name">Soakaway installation</div>
+              <div class="biz">Pulborough</div>
+              <div class="taglist"><span class="tag followup">Auto-replied</span></div>
+              <div class="row"><span class="value">&pound;2,200 est.</span><div class="avatars"><div class="miniavatar">JC</div></div></div>
+              <div class="lastcontact"><iconify-icon icon="mdi:message-reply-text-outline"></iconify-icon>Replied in 2 min</div>
             </div>
           </div>
 
@@ -202,6 +247,27 @@
               <div class="row"><span class="value">&pound;3,600 est.</span><div class="avatars"><div class="miniavatar">BV</div></div></div>
               <div class="lastcontact"><iconify-icon icon="mdi:calendar-clock-outline"></iconify-icon>Auto follow-up scheduled</div>
             </div>
+            <div class="oppcard purple">
+              <div class="name">Land drainage</div>
+              <div class="biz">Storrington</div>
+              <div class="taglist"><span class="tag followup">Follow-up Day 2</span></div>
+              <div class="row"><span class="value">&pound;5,600 est.</span><div class="avatars"><div class="miniavatar">BV</div></div></div>
+              <div class="lastcontact"><iconify-icon icon="mdi:calendar-clock-outline"></iconify-icon>Auto follow-up scheduled</div>
+            </div>
+            <div class="oppcard purple">
+              <div class="name">Cellar excavation</div>
+              <div class="biz">Chichester</div>
+              <div class="taglist"><span class="tag followup">Follow-up Day 5</span></div>
+              <div class="row"><span class="value">&pound;15,200 est.</span><div class="avatars"><div class="miniavatar">JC</div></div></div>
+              <div class="lastcontact"><iconify-icon icon="mdi:calendar-clock-outline"></iconify-icon>Auto follow-up scheduled</div>
+            </div>
+            <div class="oppcard purple">
+              <div class="name">Patio base &amp; paving prep</div>
+              <div class="biz">Angmering</div>
+              <div class="taglist"><span class="tag followup">Follow-up Day 2</span></div>
+              <div class="row"><span class="value">&pound;2,100 est.</span><div class="avatars"><div class="miniavatar">BV</div></div></div>
+              <div class="lastcontact"><iconify-icon icon="mdi:calendar-clock-outline"></iconify-icon>Auto follow-up scheduled</div>
+            </div>
           </div>
 
           <div class="col">
@@ -213,6 +279,13 @@
               <div class="row"><span class="value">&pound;12,500 est.</span><div class="avatars"><div class="miniavatar">JC</div></div></div>
               <div class="lastcontact"><iconify-icon icon="mdi:calendar-check-outline"></iconify-icon>Visit Thursday 10am</div>
             </div>
+            <div class="oppcard">
+              <div class="name">Footings &amp; foundations</div>
+              <div class="biz">Rustington</div>
+              <div class="taglist"><span class="tag new">Confirmed</span></div>
+              <div class="row"><span class="value">&pound;7,300 est.</span><div class="avatars"><div class="miniavatar">BV</div></div></div>
+              <div class="lastcontact"><iconify-icon icon="mdi:calendar-check-outline"></iconify-icon>Visit Friday 2pm</div>
+            </div>
           </div>
 
           <div class="col">
@@ -223,6 +296,34 @@
               <div class="taglist"><span class="tag won">Won</span></div>
               <div class="row"><span class="value">&pound;5,100</span><div class="avatars"><div class="miniavatar">BV</div></div></div>
               <div class="lastcontact"><iconify-icon icon="mdi:check-circle-outline"></iconify-icon>Booked in for next month</div>
+            </div>
+            <div class="oppcard green">
+              <div class="name">Retaining wall</div>
+              <div class="biz">Shoreham</div>
+              <div class="taglist"><span class="tag won">Won</span></div>
+              <div class="row"><span class="value">&pound;8,100</span><div class="avatars"><div class="miniavatar">JC</div></div></div>
+              <div class="lastcontact"><iconify-icon icon="mdi:check-circle-outline"></iconify-icon>Booked in for next month</div>
+            </div>
+            <div class="oppcard green">
+              <div class="name">Extension footings</div>
+              <div class="biz">Findon</div>
+              <div class="taglist"><span class="tag won">Won</span></div>
+              <div class="row"><span class="value">&pound;4,750</span><div class="avatars"><div class="miniavatar">BV</div></div></div>
+              <div class="lastcontact"><iconify-icon icon="mdi:check-circle-outline"></iconify-icon>In progress</div>
+            </div>
+            <div class="oppcard green">
+              <div class="name">Driveway &amp; soakaway</div>
+              <div class="biz">Worthing</div>
+              <div class="taglist"><span class="tag won">Won</span></div>
+              <div class="row"><span class="value">&pound;3,300</span><div class="avatars"><div class="miniavatar">JC</div></div></div>
+              <div class="lastcontact"><iconify-icon icon="mdi:check-circle-outline"></iconify-icon>Complete</div>
+            </div>
+            <div class="oppcard green">
+              <div class="name">Site clearance &amp; levelling</div>
+              <div class="biz">Horsham</div>
+              <div class="taglist"><span class="tag won">Won</span></div>
+              <div class="row"><span class="value">&pound;2,600</span><div class="avatars"><div class="miniavatar">BV</div></div></div>
+              <div class="lastcontact"><iconify-icon icon="mdi:check-circle-outline"></iconify-icon>Complete</div>
             </div>
           </div>
 
